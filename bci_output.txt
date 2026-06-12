@@ -1,0 +1,51 @@
+BCI Drop Action at Timestamp: 1780999683.1577666 (Confidence: 1.000)
+BCI Drop Action at Timestamp: 1780999685.2417815 (Confidence: 1.000)
+[Right Action] Command Processed Successfully!
+[Right Action] Command Processed BCI Drop Action at Timestamp: 1780996764.5412326 (Confidence: 1.000)
+[Right Action] Command Processed Successfully!
+[Right Action] Command Processed Successfully!
+BCI Drop Action at Timestamp: 1780995845.5165918 (Confidence: 1.000)
+BCI Drop Action at Timestamp: 1780995847.188432 (Confidence: 1.000)
+[Right Action] BCI Drop Action at Timestamp: 2.0 (Confidence: 0.980)
+BCI Drop Action at Timestamp: 1780986669.9119296 (Confidence: 1.000)
+BCI Drop Action at Timestamp: 1780986670.7050142 (Confidence: 1.000)
+BCI Drop Action at Timestamp: 1780986671.3114307 (Confidence: 1.000)
+[Right Action] Command Processed Successfully!
+[Right [Right Action] Command Processed Successfully!
+[Right Action] Command Processed Successfully!
+[Right Action] Command Processed Successfully!
+[Right Action] Command Processed Successfully!
+BCI Drop Action at Timestamp: 1780986156.471718 (Confidence: 1.000)
+[Right Action] Command Processed Successfully!=== BCI AUTOMATION OUTPUT FILE ===
+BCI Drop Action at Timestamp: 86.0 (Confidence: 0.885)
+BCI Drop Action at Timestamp: 2.0 (Confidence: 0.980)
+[Right Action] Command Processed BCI Drop Action at Timestamp: 1780985539.5670857 (Confidence: 1.000)
+[Right BCI Drop Action at Timestamp: 86.0 (Confidence: [Right Action] Command Processed Successfully!
+BCI Drop Action at Timestamp: 100.0 (Confidence: 0.891)
+[Right Action] Command Processed Successfully!
+[Right Action] Command Processed Successfully!
+[Right Action] Command Processed Successfully!
+BCI Drop Action at Timestamp: 16.0 (Confidence: 0.888)
+BCI Drop Action at Timestamp: 72.0 (Confidence: 0.881)
+[Right Action] Command Processed BCI Drop Action at Timestamp: 200.0 (Confidence: BCI Drop Action at Timestamp: 1780986660.58417 (Confidence: 1.000)
+BCI Drop Action at Timestamp: 1780986661.449211 (Confidence: [Right Action] Command Processed Successfully!
+[Right Action] Command Processed Successfully!
+BCI Drop Action at Timestamp: 86.0 (Confidence: 0.885)
+BCI Drop Action at Timestamp: 100.0 (Confidence: 0.891)
+[Right Action] Command Processed Successfully!
+BCI Drop Action at Timestamp: 86.0 (Confidence: 0.885)
+BCI Drop Action at Timestamp: 100.0 (Confidence: 0.891)
+BCI Drop Action at Timestamp: 1780993456.0762827 (Confidence: 1.000)
+BCI Drop Action at Timestamp: 1780993463.8441565 (Confidence: 1.000)
+[Right Action] Command Processed BCI Drop Action at Timestamp: 1780995871.9807281 (Confidence: 1.000)
+BCI Drop Action at Timestamp: 1780995874.364477 (Confidence: 1.000)
+[Right Action] Command Processed Successfully!
+[Right Action] Command Processed [Right Action] Command Processed Successfully!
+[Right Action] Command Processed Successfully!
+BCI Drop Action at Timestamp: 1780998922.9578032 (Confidence: 1.000)
+[Right Action] Command Processed Successfully!
+BCI Drop Action at Timestamp: 1780998927.773632 (Confidence: 1.000)
+BCI Drop Action at Timestamp: 1780998930.718132 (Confidence: 1.000)
+BCI Drop Action at Timestamp: 1780998937.5258687 (Confidence: 1.000)
+[Right Action] Command Processed BCI Drop Action at Timestamp: 1780999489.7978222 (Confidence: 1.000)
+[Right Action] Command Processed 
